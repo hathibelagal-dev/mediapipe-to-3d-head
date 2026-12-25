@@ -1,0 +1,25 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Downloaded runtime assets and third-party checkout
+/models/
+/ict-facekit/
+/ICT-FaceKit/
+
+# Generated tracking outputs
+*_landmarks.json
+*_landmarks.mp4
+*_ict_animation.blend
+*.blend1
+*.blend2
+
+# Local OS and editor files
+.DS_Store
+.idea/
+.vscode/
